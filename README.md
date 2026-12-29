@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة mcp_standards للغة APL
 
 مكتبة mcp_standards للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mcp_standards`.
